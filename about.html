@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Mini Mart</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+        
+        /* Header Styles */
+        .header {
+            background-color: #f8f9fa;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo img {
+            width: 150px;
+        }
+        
+        .navbar nav ul {
+            display: flex;
+        }
+        
+        .navbar nav ul li {
+            list-style: none;
+            margin-left: 20px;
+        }
+        
+        .navbar nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .navbar nav ul li a:hover {
+            color: #ff5e14;
+        }
+        
+        .menu-icon {
+            display: none;
+        }
+        
+        /* About Section Styles */
+        .about-section {
+            background-color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+        
+        .about-section h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .about-section p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        /* Footer Styles */
+        .footer {
+            background-color: #333;
+            color: #fff;
+            padding: 30px 0; /* Reduced padding here */
+            text-align: center;
+        }
+        
+        .footer-col-2 ul,
+        .footer-col-3 ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-col-2 ul li,
+        .footer-col-3 ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-col-2 ul li a,
+        .footer-col-3 ul li a {
+            text-decoration: none;
+            color: #fff;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-col-2 ul li a:hover,
+        .footer-col-3 ul li a:hover {
+            color: #ff5e14;
+        }
+        
+        /* Responsive Styles */
+        @media only screen and (max-width: 768px) {
+            .container {
+                width: 100%;
+            }
+        
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        
+            .menu-icon {
+                display: block;
+                cursor: pointer;
+            }
+        
+            .navbar nav {
+                display: none;
+            }
+        
+            .navbar.active nav {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+            }
+        
+            .navbar nav ul li {
+                margin: 10px 0;
+            }
+        }
+    </style>
+    <script src="https://kit.fontawesome.com/30c62605d4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo1.png" width="150px">
+                </div>
+                <nav>
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="Login.html">Account</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html"><img src="images/cart.png" width="30px" height="30px"></a>
+                <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+    </div>
+
+    <div class="about-section">
+        <div class="container">
+            <h2>About Mini Mart</h2>
+            <p>Welcome to Mini Mart, your one-stop destination for all your grocery needs. Founded by Supriti Sinha, our mission is to provide a convenient and seamless shopping experience for our customers.</p>
+            <p>At Mini Mart, we understand the importance of quality and freshness when it comes to groceries. That's why we source our products from trusted suppliers and ensure that only the freshest items reach your doorstep.</p>
+            <p>Whether you're looking for fresh produce, pantry staples, or household essentials, we've got you covered. With a wide selection of products and flexible delivery options, we strive to make grocery shopping hassle-free.</p>
+            <p>Our team is dedicated to providing exceptional customer service and ensuring your satisfaction with every purchase. We value your feedback and are constantly working to improve our services to better serve your needs.</p>
+            <p>Thank you for choosing Mini Mart for your grocery needs. We look forward to serving you and becoming your preferred online grocery store.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <img src="images/logo1.png">
+                    <p>Enjoy a convenient shopping experience. Order grocery from anywhere at your ease.</p>
+                </div>
+                <div class="footer-col-2">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Contact</a></li>
+                        <li><a href="">Shop</a></li>
+                        <li><a href="">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href=""><i class="fab fa-facebook-square"></i> FaceBook</a></li>
+                        <li><a href=""><i class="fab fa-whatsapp-square"></i> Whatsapp</a></li>
+                        <li><a href=""><i class="fab fa-instagram-square"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">@Copyright 2023 - Mini Mart</p>
+        </div>
+    </div>
+
+    <!-- JS for toggle menu -->
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle() {
+            if (MenuItems.style.maxHeight == "0px") {
+                MenuItems.style.maxHeight = "200px";
+            } else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+
+</body>
+</html>
